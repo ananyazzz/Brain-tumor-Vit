@@ -10,7 +10,7 @@
 
 <br/>
 
-> **Classifying brain tumor MRI scans into 4 categories using a Vision Transformer (ViT) architecture — implemented entirely from scratch in PyTorch.**
+> **Classifying brain tumor MRI scans into 4 categories using a Vision Transformer (ViT) architecture**
 
 <br/>
 
